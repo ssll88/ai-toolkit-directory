@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-15T06:21:24.641898+00:00",
+  "last_updated": "2026-12-16T04:12:00.683710+00:00",
   "tools": [
     {
       "id": "procore",
@@ -901,6 +901,27 @@
         "open-source",
         "github",
         "typescript"
+      ],
+      "source": "github-trending"
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify",
+      "tagline": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. ",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "category": "code",
+      "pricing": "free",
+      "features": [
+        "Open source",
+        "Self-hosted"
+      ],
+      "rating": 5.0,
+      "added": "2026-12-16",
+      "tags": [
+        "open-source",
+        "github",
+        "python"
       ],
       "source": "github-trending"
     }
