@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-28T19:53:37.632383+00:00",
+  "last_updated": "2026-12-29T08:59:32.141956+00:00",
   "tools": [
     {
       "id": "procore",
@@ -924,6 +924,26 @@
         "python"
       ],
       "source": "github-trending"
+    },
+    {
+      "id": "lobbyclip",
+      "name": "LobbyClip",
+      "tagline": "Two-photo hotel-lobby duo videos",
+      "description": "Combines two photos of friends, couples or pets into hotel-lobby duo videos. Photo-layout previews are free; MP4 generation is paid.",
+      "url": "https://www.lobbyclip.com/",
+      "category": "video",
+      "pricing": "paid",
+      "features": [
+        "Two-photo duo videos",
+        "Free layout previews",
+        "Paid 1–15 second MP4 generation"
+      ],
+      "added": "2026-12-29",
+      "tags": [
+        "photo-to-video",
+        "two-photo",
+        "creative-video"
+      ]
     }
   ]
 }
